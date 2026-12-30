@@ -1,0 +1,9 @@
+[
+  { "prompt": "i want to start a small gardening podcast, alone, with a budget of 100 €. how do i go about it?", "should_trigger": true },
+  { "prompt": "make me a showcase website for a plumber, as simple as possible", "should_trigger": true },
+  { "prompt": "i'd like a 30 second video ad for my studio, help me make it", "should_trigger": true },
+  { "prompt": "write me a telegram bot that sends me the weather every morning", "should_trigger": true },
+  { "prompt": "my backup script stopped working yesterday, fix it and improve it", "should_trigger": true },
+  { "prompt": "what's the difference between a jpg and a png?", "should_trigger": false },
+  { "prompt": "fix the mistake in this sentence: the dogs barks", "should_trigger": false }
+]
