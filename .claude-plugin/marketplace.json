@@ -1,0 +1,12 @@
+{
+  "name": "likeapro",
+  "description": "The likeapro skill for Claude Code",
+  "owner": { "name": "the likeapro authors" },
+  "plugins": [
+    {
+      "name": "likeapro",
+      "source": "./",
+      "description": "Looks at how professionals work, keeps the simplest solution, proves that it works."
+    }
+  ]
+}
