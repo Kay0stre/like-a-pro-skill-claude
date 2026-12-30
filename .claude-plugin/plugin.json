@@ -1,0 +1,8 @@
+{
+  "name": "likeapro",
+  "version": "2.0.0",
+  "description": "Looks at how professionals work, keeps the simplest solution, proves that it works.",
+  "author": { "name": "the likeapro authors" },
+  "license": "MIT",
+  "keywords": ["skill", "workflow", "research", "simplicity"]
+}
